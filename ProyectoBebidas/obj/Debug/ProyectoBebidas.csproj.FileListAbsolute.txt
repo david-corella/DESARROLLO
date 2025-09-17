@@ -1,0 +1,12 @@
+C:\Users\david\Documents\UNI\Semestres\Semestre 3\C#\Desarrollo\ProyectoBebidas\bin\Debug\ProyectoBebidas.exe.config
+C:\Users\david\Documents\UNI\Semestres\Semestre 3\C#\Desarrollo\ProyectoBebidas\bin\Debug\ProyectoBebidas.exe
+C:\Users\david\Documents\UNI\Semestres\Semestre 3\C#\Desarrollo\ProyectoBebidas\bin\Debug\ProyectoBebidas.pdb
+C:\Users\david\Documents\UNI\Semestres\Semestre 3\C#\Desarrollo\ProyectoBebidas\obj\Debug\ProyectoBebidas.csproj.AssemblyReference.cache
+C:\Users\david\Documents\UNI\Semestres\Semestre 3\C#\Desarrollo\ProyectoBebidas\obj\Debug\ProyectoBebidas.VentanaPrincipal.resources
+C:\Users\david\Documents\UNI\Semestres\Semestre 3\C#\Desarrollo\ProyectoBebidas\obj\Debug\ProyectoBebidas.Properties.Resources.resources
+C:\Users\david\Documents\UNI\Semestres\Semestre 3\C#\Desarrollo\ProyectoBebidas\obj\Debug\ProyectoBebidas.csproj.GenerateResource.cache
+C:\Users\david\Documents\UNI\Semestres\Semestre 3\C#\Desarrollo\ProyectoBebidas\obj\Debug\ProyectoBebidas.csproj.CoreCompileInputs.cache
+C:\Users\david\Documents\UNI\Semestres\Semestre 3\C#\Desarrollo\ProyectoBebidas\obj\Debug\ProyectoBebidas.exe
+C:\Users\david\Documents\UNI\Semestres\Semestre 3\C#\Desarrollo\ProyectoBebidas\obj\Debug\ProyectoBebidas.pdb
+C:\Users\david\Documents\UNI\Semestres\Semestre 3\C#\Desarrollo\ProyectoBebidas\obj\Debug\ProyectoBebidas.exe.config
+C:\Users\david\Documents\UNI\Semestres\Semestre 3\C#\Desarrollo\ProyectoBebidas\obj\Debug\ProyectoBebidas.AgregarEditar.resources
